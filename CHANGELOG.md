@@ -8,6 +8,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 PRs and issues are linked, so you can find more about it. Thanks to [ChangelogLinker](https://github.com/Symplify/ChangelogLinker).
 
 <!-- changelog-linker -->
+## 7.0.0 - 2026-12-03
+
+<!-- Release notes generated using configuration in .github/release.yml at 7.x -->
+### What's Changed
+
+#### Other Changes
+
+* Bump minimum version of PHP to 8.2 by @zingimmick in https://github.com/zingimmick/laravel-sms/pull/357
+* Support for PHP 8.6 by @zingimmick in https://github.com/zingimmick/laravel-sms/pull/358
+
+**Full Changelog**: https://github.com/zingimmick/laravel-sms/compare/6.7.0...7.0.0
+
 ## 6.7.0 - 2026-03-27
 
 <!-- Release notes generated using configuration in .github/release.yml at 6.x -->
