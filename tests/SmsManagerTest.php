@@ -219,7 +219,7 @@ final class SmsManagerTest extends TestCase
     }
 
     /**
-     * @phpstan-return \Mockery\Expectation
+     * @return \Mockery\Expectation
      */
     private function prepareLoggerExpectation(?string $channel = null, string $level = 'info')
     {
